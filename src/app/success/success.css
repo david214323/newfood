@@ -1,0 +1,19 @@
+*{margin:0;padding:0;border:0;font-size:100%;font:inherit;vertical-align:baseline}
+  body,html{height:100%}
+  body{background:#000;font-family:ulp-font,-apple-system,BlinkMacSystemFont,Roboto,Helvetica,sans-serif;font-weight:400;overflow:auto;display:flex;align-items:center;justify-content:center;min-height:100vh}
+  .card{background:#fff;border-radius:5px;box-shadow:0 12px 40px rgba(0,0,0,.12);width:400px;max-width:90vw;padding:40px 40px 32px;text-align:center}
+  .logo{display:block;max-height:52px;margin:0 auto 24px}
+  .check{font-size:56px;margin-bottom:16px}
+  h1{font-size:24px;color:#0a8852;font-weight:400;margin-bottom:12px}
+  .msg{font-size:14px;color:#6f7780;line-height:1.6;margin-bottom:24px}
+  .redirect{font-size:13px;color:#999}
+  .redirect a{color:rgb(0,123,173);text-decoration:none}
+
+  .input-wrapper .js-required {
+  transition: all 0.15s ease;
+}
+
+.input-wrapper .js-required.has-value {
+  top: 0.35rem;
+  font-size: 0.75rem;
+}
